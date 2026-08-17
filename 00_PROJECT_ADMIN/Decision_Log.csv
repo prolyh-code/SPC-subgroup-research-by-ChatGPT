@@ -1,0 +1,8 @@
+Decision_ID,Date,Decision,Reason,Status,Owner,Related_File
+RS-01,2026-08-16,"부분군 크기보다 Within/Between 변동 정의를 먼저 수행","합리적 부분군의 목적은 이상변동을 부분군 사이에 드러내는 것",Approved,Research,"04_METHODS/Rational_Subgroup_Decision_Framework.md"
+RS-02,2026-08-16,"표본설계는 n과 h를 함께 최적화하고 자동측정은 r도 고려","ARL만으로 실제 검출시간과 데이터량을 설명할 수 없음",Approved,Research,"05_ANALYSIS/07_Sampling_Optimization/Sampling_Optimization_Plan.md"
+DA-01,2026-08-16,"자동측정 Raw 보존과 SPC Feature 축약을 분리","추적성을 유지하면서 운영 데이터량을 줄임",Approved,Research,"04_METHODS/Minimum_Metadata_Standard.md"
+TS-01,2026-08-16,"자동·고빈도 CTQ는 시계열 구조를 선행 점검","자기상관·추세·주기가 관리한계에 영향",Approved,Research,"05_ANALYSIS/06_Autocorrelation/Time_Structure_Screening_TS-01.md"
+CS-01,2026-08-16,"첫 상세 사례는 Screw/Bolt Torque로 선정","Tool·Joint·시간·Curve의 다층 변동구조와 전수 추적성 보유",Approved,Research,"02_PROCESS_CTQ_MAP/Rational_Subgroup_Design_Matrix_v1.csv"
+RC-01,2026-08-16,"기존 /mnt/data ZIP 미가용 상태에서 대화 기반 복원본 생성","현재 세션에서 원 ZIP과 폴더를 찾지 못함",Recorded,Research,"99_ARCHIVE/RESTORE_NOTE_2026-08-16.md"
+

@@ -1,0 +1,8 @@
+CTQ_Type,Examples,Measurement_Mode,Raw_Data_Policy,Primary_Variation_Sources,Initial_Subgroup_Candidate,Initial_Chart_Candidate,MSA_Priority,Research_Status
+Automatic fastening,"Bolt/Screw Torque; Angle; Curve",100% automatic,"Preserve all raw + curve reference","Tool; spindle; joint; recipe; model; wear; time","Tool×Joint stratified n=1 or short snapshot","I-MR; EWMA; CUSUM; residual SPC",High,"First case study"
+Automatic charge,"Refrigerant charge mass",100% automatic,"Preserve all raw","Filler; valve; recipe; model; ambient; drift","Filler×Recipe n=1 or snapshot","I-MR; EWMA; residual SPC",High,"Second case study"
+Automatic dimension,"Vision gap; dimension; angle",100% automatic,"Preserve all raw + image/feature reference","Camera; fixture; station; model; calibration; lighting","Fixture×Model n=1 or snapshot","I-MR; Xbar-R/S; multivariate",High,Hypothesis
+Manual dimension,"Gap; cabinet dimension; alignment",Manual sample,"Preserve every result","Operator; gauge; fixture; model; time","Same-condition instantaneous n=3~5 candidate","Xbar-R; I-MR if n=1",Very high,"Third case study"
+Destructive strength,"PP-band; weld; peel; tensile",Destructive,"Preserve every result and specimen context","Supplier; material lot; setup; environment; machine","Lot/event stratified n=1~3 candidate","I-MR; EWMA; event rule",High,"Fourth case study"
+Low-frequency functional,"Manual functional/quality tests",Manual low frequency,"Preserve every result","Operator; setup; model; shift; test system","Do not force subgroup; n=1 candidate","I-MR or attribute chart",High,Hypothesis
+

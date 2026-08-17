@@ -1,0 +1,12 @@
+Source_ID,Category,Organization,Title,Edition_or_Date,URL,Research_Use,Verification_Status,Access_Note
+STD-001,Standard,ISO,ISO 7870-2 Control charts - Shewhart control charts,2023,https://www.iso.org/standard/78859.html,"Shewhart 관리도 원칙과 해석",Verified official metadata,"Full text licensed"
+STD-002,Standard,ISO,ISO 22514-2 Capability and performance of time-dependent process models,2026,https://www.iso.org/standard/88883.html,"비정상·시간의존 공정의 능력/성과",Verified official metadata,"Full text licensed"
+STD-003,Standard,ISO,ISO 22514-4 Process capability estimates and performance measures,2016,https://www.iso.org/standard/65289.html,"공정능력·성과 지수",Verified official metadata,"Confirmed current by ISO in 2022"
+STD-004,Standard,ISO,ISO 22514-7 Capability of measurement processes,2021,https://www.iso.org/standard/80624.html,"측정공정 능력과 수용기준",Verified official metadata,"Amd 1:2024 exists"
+STD-005,Standard,ISO,ISO 7870-4 Cumulative sum charts,2021,https://www.iso.org/standard/62661.html,"CUSUM 관리도",To verify official page,"Full text licensed"
+STD-006,Standard,ISO,ISO 7870-6 EWMA control charts for the process mean,2024,https://www.iso.org/standard/78469.html,"EWMA 관리도",To verify official page,"Full text licensed"
+INS-001,Research Institute,NIST/SEMATECH,Subgroup Analysis - variance components and subgroup choice,n.d.,https://www.itl.nist.gov/div898/handbook/pmc/section6/pmc613.htm,"부분군 정의별 관리도 차이와 분산성분",Verified official public,"Open web"
+INS-002,Research Institute,NIST/SEMATECH,e-Handbook of Statistical Methods,n.d.,https://www.itl.nist.gov/div898/handbook/,"SPC·시계열·관리도·공정능력 분석방법",Verified official public,"Open web"
+IND-001,Industry Manual,AIAG & VDA,SPC Manual 1st Edition,2026-07,,"현대 제조환경의 SPC benchmark",To verify and acquire,"Citation noted in prior research conversation"
+DOC-001,Project Input,User attachment,Initial capability/control-chart material,2026-08,,"Cp/Cpk/Ppk 및 관리도 출발 자료",Unavailable in current session,"Reattach or recover from original ZIP"
+
