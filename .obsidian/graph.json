@@ -1,0 +1,13 @@
+{
+  "collapse-filter": false,
+  "search-match-distance": 80,
+  "search-language": "ko",
+  "show-tags": true,
+  "show-arrows": true,
+  "show-folder": true,
+  "show-file": true,
+  "show-other-files": true,
+  "hide-empty": false,
+  "hide-metadata": false,
+  "show-attachments": true
+}
